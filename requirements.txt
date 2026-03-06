@@ -3,3 +3,5 @@ line-bot-sdk
 google-genai
 python-dotenv
 gunicorn
+google-cloud-firestore
+google-cloud-tasks
