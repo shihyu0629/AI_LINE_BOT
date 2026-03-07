@@ -150,9 +150,10 @@ def process_message_task():
 
         # Generate response from Gemini
         response = client.models.generate_content(
-            model='gemini-2.5-flash', 
+            model='gemini-2.5-flash-lite', 
             contents=contents, 
             config=types.GenerateContentConfig(
+                thinking_config=types.ThinkingConfig(thinking_budget=0),
                 tools=[types.Tool(
                     google_search=types.GoogleSearch()
                 )]
